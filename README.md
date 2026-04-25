@@ -27,11 +27,10 @@ It provides the core cryptographic foundation for **AstraBail**, ensuring that y
 
 ## 📦 Installation
 
-Since this library is part of the private Astra ecosystem, you link it directly via local path in your AstraBail project.
+This library is designed to be used as a dependency for **AstraBail**. You can install it directly from GitHub:
 
 ```bash
-# Di dalam folder AstraBail
-npm install file:../astra-libsignal
+npm install github:Danimaru-ze/astra-libsignal
 ```
 
 ## 🛠️ Usage Example
